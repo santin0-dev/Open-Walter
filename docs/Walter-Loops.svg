@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1190" width="1600" height="1190" font-family="Arial, sans-serif"><title>Walter MVP architecture and request flows</title><defs><marker id="go" markerWidth="6" markerHeight="6" refX="5.5" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#40586b"/></marker><marker id="back" markerWidth="6" markerHeight="6" refX="5.5" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#ad4143"/></marker></defs><rect width="100%" height="100%" fill="white"/><text x="32" y="51.9" font-size="34" font-weight="600" text-anchor="start" fill="#192f43">Walter   /   Agent architecture</text>
+<text x="1000" y="48.599999999999994" font-size="16" font-weight="600" text-anchor="start" fill="#087162">MVP PROPOSAL</text>
+<text x="1200" y="48.949999999999996" font-size="17" font-weight="400" text-anchor="start" fill="#40586b">Solid = request</text>
+<text x="1370" y="48.949999999999996" font-size="17" font-weight="400" text-anchor="start" fill="#ad4143">Dashed = result</text>
+<rect x="24" y="84" width="1552" height="390" rx="13" fill="#f7f9fc" stroke="#ccd9e4" stroke-width="1"/>
+<text x="57" y="128.75" font-size="25" font-weight="600" text-anchor="start" fill="#192f43">01    The agent loop</text>
+<text x="1142.6875" y="126.3" font-size="18" font-weight="400" text-anchor="start" fill="#40586b">Each tool returns evidence or an error to its caller.</text>
+<rect x="58" y="166" width="226" height="98" rx="13" fill="#ffffff" stroke="#668198" stroke-width="2"/>
+<text x="171.0" y="197.35" font-size="21" font-weight="600" text-anchor="middle" fill="#192f43">Desktop UI</text>
+<text x="171.0" y="225.75" font-size="17" font-weight="400" text-anchor="middle" fill="#40586b">Ask, clarify, approve</text>
+<text x="171.0" y="246.14999999999998" font-size="17" font-weight="400" text-anchor="middle" fill="#40586b">or cancel</text>
+<rect x="435" y="166" width="264" height="98" rx="13" fill="#ffe1dd" stroke="#ad4143" stroke-width="2"/>
+<text x="567.0" y="197.35" font-size="21" font-weight="600" text-anchor="middle" fill="#192f43">Agent orchestrator</text>
+<text x="567.0" y="225.75" font-size="17" font-weight="400" text-anchor="middle" fill="#40586b">Track the task, evidence</text>
+<text x="567.0" y="246.14999999999998" font-size="17" font-weight="400" text-anchor="middle" fill="#40586b">and project context</text>
+<rect x="849" y="166" width="270" height="98" rx="13" fill="#d6f6ea" stroke="#087162" stroke-width="2"/>
+<text x="984.0" y="197.35" font-size="21" font-weight="600" text-anchor="middle" fill="#192f43">Tool executor</text>
+<text x="984.0" y="225.75" font-size="17" font-weight="400" text-anchor="middle" fill="#40586b">Validate arguments</text>
+<text x="984.0" y="246.14999999999998" font-size="17" font-weight="400" text-anchor="middle" fill="#40586b">and check permissions</text>
+<rect x="1268" y="156" width="269" height="118" rx="13" fill="#d6f6ea" stroke="#087162" stroke-width="2"/>
+<text x="1402.5" y="186.35" font-size="21" font-weight="600" text-anchor="middle" fill="#192f43">Tool handlers</text>
+<text x="1402.5" y="215.55" font-size="17" font-weight="400" text-anchor="middle" fill="#40586b">Local search · Web search</text>
+<text x="1402.5" y="235.95" font-size="17" font-weight="400" text-anchor="middle" fill="#40586b">Deep research</text>
+<text x="1402.5" y="256.35" font-size="17" font-weight="400" text-anchor="middle" fill="#40586b">Cloud code / maths</text>
+<polyline points="290,194 429,194" fill="none" stroke="#40586b" stroke-width="2.3" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#go)"/>
+<polyline points="429,234 290,234" fill="none" stroke="#ad4143" stroke-width="2.3" stroke-linejoin="round" stroke-dasharray="8 6" marker-end="url(#back)"/>
+<text x="359.5" y="184.6" font-size="16" font-weight="400" text-anchor="middle" fill="#40586b">User input</text>
+<text x="359.5" y="256.6" font-size="16" font-weight="400" text-anchor="middle" fill="#ad4143">Reply or prompt</text>
+<polyline points="705,194 843,194" fill="none" stroke="#40586b" stroke-width="2.3" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#go)"/>
+<polyline points="843,234 705,234" fill="none" stroke="#ad4143" stroke-width="2.3" stroke-linejoin="round" stroke-dasharray="8 6" marker-end="url(#back)"/>
+<text x="774.0" y="184.6" font-size="16" font-weight="400" text-anchor="middle" fill="#40586b">Tool request</text>
+<text x="774.0" y="256.6" font-size="16" font-weight="400" text-anchor="middle" fill="#ad4143">Result or error</text>
+<polyline points="1125,194 1262,194" fill="none" stroke="#40586b" stroke-width="2.3" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#go)"/>
+<polyline points="1262,234 1125,234" fill="none" stroke="#ad4143" stroke-width="2.3" stroke-linejoin="round" stroke-dasharray="8 6" marker-end="url(#back)"/>
+<text x="1193.5" y="184.6" font-size="16" font-weight="400" text-anchor="middle" fill="#40586b">Run one tool</text>
+<text x="1193.5" y="256.6" font-size="16" font-weight="400" text-anchor="middle" fill="#ad4143">Return data</text>
+<rect x="58" y="334" width="226" height="84" rx="13" fill="#e1edff" stroke="#22599c" stroke-width="2"/>
+<text x="171.0" y="369.34999999999997" font-size="21" font-weight="600" text-anchor="middle" fill="#192f43">Cloud model API</text>
+<text x="171.0" y="396.95" font-size="17" font-weight="400" text-anchor="middle" fill="#40586b">Generate a response</text>
+<rect x="435" y="334" width="264" height="84" rx="13" fill="#fff1c6" stroke="#88510a" stroke-width="2"/>
+<text x="567.0" y="369.34999999999997" font-size="21" font-weight="600" text-anchor="middle" fill="#192f43">Model provider</text>
+<text x="567.0" y="396.95" font-size="17" font-weight="400" text-anchor="middle" fill="#40586b">Send approved context</text>
+<polyline points="290,356 429,356" fill="none" stroke="#ad4143" stroke-width="2.3" stroke-linejoin="round" stroke-dasharray="8 6" marker-end="url(#back)"/>
+<polyline points="429,396 290,396" fill="none" stroke="#40586b" stroke-width="2.3" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#go)"/>
+<text x="359" y="346.59999999999997" font-size="16" font-weight="400" text-anchor="middle" fill="#ad4143">Model output</text>
+<text x="359" y="418.59999999999997" font-size="16" font-weight="400" text-anchor="middle" fill="#40586b">API request</text>
+<polyline points="528,270 528,328" fill="none" stroke="#40586b" stroke-width="2.3" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#go)"/>
+<polyline points="608,328 608,270" fill="none" stroke="#ad4143" stroke-width="2.3" stroke-linejoin="round" stroke-dasharray="8 6" marker-end="url(#back)"/>
+<text x="459" y="305.59999999999997" font-size="16" font-weight="400" text-anchor="middle" fill="#40586b">Context</text>
+<text x="722" y="305.59999999999997" font-size="16" font-weight="400" text-anchor="middle" fill="#ad4143">Text or tool request</text>
+<rect x="849" y="334" width="270" height="84" rx="13" fill="#edf1f6" stroke="#526c80" stroke-width="2"/>
+<text x="984.0" y="369.34999999999997" font-size="21" font-weight="600" text-anchor="middle" fill="#192f43">Tool registry</text>
+<text x="984.0" y="396.95" font-size="17" font-weight="400" text-anchor="middle" fill="#40586b">Names, schemas, handlers</text>
+<polyline points="943,270 943,328" fill="none" stroke="#40586b" stroke-width="2.3" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#go)"/>
+<polyline points="1025,328 1025,270" fill="none" stroke="#ad4143" stroke-width="2.3" stroke-linejoin="round" stroke-dasharray="8 6" marker-end="url(#back)"/>
+<text x="890" y="305.59999999999997" font-size="16" font-weight="400" text-anchor="middle" fill="#40586b">Look up</text>
+<text x="1085" y="305.59999999999997" font-size="16" font-weight="400" text-anchor="middle" fill="#ad4143">Handler</text>
+<text x="1190" y="318.59999999999997" font-size="16" font-weight="600" text-anchor="start" fill="#087162">BEFORE EXECUTION</text>
+<text x="1190" y="353.54999999999995" font-size="17" font-weight="400" text-anchor="start" fill="#40586b">Ask before changes, external code</text>
+<text x="1190" y="373.95" font-size="17" font-weight="400" text-anchor="start" fill="#40586b">runs or sharing unapproved data.</text>
+<text x="1190" y="394.34999999999997" font-size="17" font-weight="400" text-anchor="start" fill="#40586b">If denied, stop that action.</text>
+<text x="59" y="452.3" font-size="18" font-weight="400" text-anchor="start" fill="#087162">The orchestrator sends approved results back to the model. Walter can then answer, ask for clarification or request another tool.</text>
+<rect x="24" y="492" width="1552" height="326" rx="13" fill="#f7f9fc" stroke="#ccd9e4" stroke-width="1"/>
+<text x="57" y="536.75" font-size="25" font-weight="600" text-anchor="start" fill="#192f43">02    Local knowledge</text>
+<text x="1018.53125" y="534.3000000000001" font-size="18" font-weight="400" text-anchor="start" fill="#40586b">The same search_knowledge tool serves both chat and research.</text>
+<text x="60" y="623.9499999999999" font-size="17" font-weight="600" text-anchor="start" fill="#087162">IMPORT</text>
+<text x="60" y="741.9499999999999" font-size="17" font-weight="600" text-anchor="start" fill="#22599c">SEARCH</text>
+<rect x="182" y="575" width="288" height="86" rx="13" fill="#ffffff" stroke="#668198" stroke-width="2"/>
+<text x="326.0" y="611.35" font-size="21" font-weight="600" text-anchor="middle" fill="#192f43">Add or update files</text>
+<text x="326.0" y="638.9499999999999" font-size="17" font-weight="400" text-anchor="middle" fill="#40586b">Only the selected project</text>
+<rect x="552" y="575" width="295" height="86" rx="13" fill="#ffffff" stroke="#668198" stroke-width="2"/>
+<text x="699.5" y="611.35" font-size="21" font-weight="600" text-anchor="middle" fill="#192f43">Extract and split text</text>
+<text x="699.5" y="638.9499999999999" font-size="17" font-weight="400" text-anchor="middle" fill="#40586b">Keep revision, page or line</text>
+<rect x="931" y="575" width="265" height="86" rx="13" fill="#d6f6ea" stroke="#087162" stroke-width="2"/>
+<text x="1063.5" y="611.35" font-size="21" font-weight="600" text-anchor="middle" fill="#192f43">SQLite + FTS5</text>
+<text x="1063.5" y="638.9499999999999" font-size="17" font-weight="400" text-anchor="middle" fill="#40586b">Store passages and index</text>
+<polyline points="476,618 546,618" fill="none" stroke="#40586b" stroke-width="2.3" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#go)"/>
+<polyline points="853,618 925,618" fill="none" stroke="#40586b" stroke-width="2.3" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#go)"/>
+<text x="1236" y="603.75" font-size="17" font-weight="400" text-anchor="start" fill="#40586b">Re-index changed files only.</text>
+<text x="1236" y="624.15" font-size="17" font-weight="400" text-anchor="start" fill="#40586b">Keep original files in place.</text>
+<rect x="182" y="693" width="288" height="86" rx="13" fill="#ffffff" stroke="#668198" stroke-width="2"/>
+<text x="326.0" y="729.35" font-size="21" font-weight="600" text-anchor="middle" fill="#192f43">Chat or researcher</text>
+<text x="326.0" y="756.9499999999999" font-size="17" font-weight="400" text-anchor="middle" fill="#40586b">Call via the tool executor</text>
+<rect x="552" y="693" width="295" height="86" rx="13" fill="#e1edff" stroke="#22599c" stroke-width="2"/>
+<text x="699.5" y="729.35" font-size="21" font-weight="600" text-anchor="middle" fill="#192f43">search_knowledge</text>
+<text x="699.5" y="756.9499999999999" font-size="17" font-weight="400" text-anchor="middle" fill="#40586b">Check project and file scope</text>
+<rect x="931" y="693" width="265" height="86" rx="13" fill="#e1edff" stroke="#22599c" stroke-width="2"/>
+<text x="1063.5" y="729.35" font-size="21" font-weight="600" text-anchor="middle" fill="#192f43">Retrieve and rank</text>
+<text x="1063.5" y="756.9499999999999" font-size="17" font-weight="400" text-anchor="middle" fill="#40586b">Read the existing index</text>
+<rect x="1261" y="693" width="276" height="86" rx="13" fill="#d6f6ea" stroke="#087162" stroke-width="2"/>
+<text x="1399.0" y="729.35" font-size="21" font-weight="600" text-anchor="middle" fill="#192f43">Return to executor</text>
+<text x="1399.0" y="756.9499999999999" font-size="17" font-weight="400" text-anchor="middle" fill="#40586b">Excerpts + source locations</text>
+<polyline points="476,736 546,736" fill="none" stroke="#40586b" stroke-width="2.3" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#go)"/>
+<polyline points="853,736 925,736" fill="none" stroke="#40586b" stroke-width="2.3" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#go)"/>
+<polyline points="1020,687 1020,667" fill="none" stroke="#40586b" stroke-width="2.3" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#go)"/>
+<polyline points="1107,667 1107,687" fill="none" stroke="#ad4143" stroke-width="2.3" stroke-linejoin="round" stroke-dasharray="8 6" marker-end="url(#back)"/>
+<polyline points="1202,736 1255,736" fill="none" stroke="#ad4143" stroke-width="2.3" stroke-linejoin="round" stroke-dasharray="8 6" marker-end="url(#back)"/>
+<text x="182" y="804.6" font-size="16" font-weight="400" text-anchor="start" fill="#40586b">A search with no matches is different from a failed search. Report which happened so Walter can choose the next step.</text>
+<rect x="24" y="836" width="1552" height="279" rx="13" fill="#f7f9fc" stroke="#ccd9e4" stroke-width="1"/>
+<text x="57" y="880.75" font-size="25" font-weight="600" text-anchor="start" fill="#192f43">03    Deep research</text>
+<text x="1073.59375" y="878.3000000000001" font-size="18" font-weight="400" text-anchor="start" fill="#40586b">One tool in the main loop. Up to three researchers per run.</text>
+<rect x="58" y="923" width="247" height="94" rx="13" fill="#ffffff" stroke="#668198" stroke-width="2"/>
+<text x="181.5" y="963.35" font-size="21" font-weight="600" text-anchor="middle" fill="#192f43">Research brief</text>
+<text x="181.5" y="990.9499999999999" font-size="17" font-weight="400" text-anchor="middle" fill="#40586b">Scope and questions</text>
+<rect x="448" y="923" width="279" height="94" rx="13" fill="#fff1c6" stroke="#88510a" stroke-width="2"/>
+<text x="587.5" y="963.35" font-size="21" font-weight="600" text-anchor="middle" fill="#192f43">Research supervisor</text>
+<text x="587.5" y="990.9499999999999" font-size="17" font-weight="400" text-anchor="middle" fill="#40586b">Delegate and check gaps</text>
+<rect x="900" y="923" width="264" height="94" rx="13" fill="#e1edff" stroke="#22599c" stroke-width="2"/>
+<text x="1032.0" y="963.35" font-size="21" font-weight="600" text-anchor="middle" fill="#192f43">1–3 researchers</text>
+<text x="1032.0" y="990.9499999999999" font-size="17" font-weight="400" text-anchor="middle" fill="#40586b">Compare sources</text>
+<rect x="1302" y="923" width="235" height="94" rx="13" fill="#d6f6ea" stroke="#087162" stroke-width="2"/>
+<text x="1419.5" y="963.35" font-size="21" font-weight="600" text-anchor="middle" fill="#192f43">Shared executor</text>
+<text x="1419.5" y="990.9499999999999" font-size="17" font-weight="400" text-anchor="middle" fill="#40586b">Local search + web</text>
+<polyline points="311,970 442,970" fill="none" stroke="#40586b" stroke-width="2.3" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#go)"/>
+<text x="376" y="958.6" font-size="16" font-weight="400" text-anchor="middle" fill="#40586b">Brief</text>
+<polyline points="733,950 894,950" fill="none" stroke="#40586b" stroke-width="2.3" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#go)"/>
+<polyline points="894,990 733,990" fill="none" stroke="#ad4143" stroke-width="2.3" stroke-linejoin="round" stroke-dasharray="8 6" marker-end="url(#back)"/>
+<text x="813.5" y="940.6" font-size="16" font-weight="400" text-anchor="middle" fill="#40586b">Subquestions</text>
+<text x="813.5" y="1012.6" font-size="16" font-weight="400" text-anchor="middle" fill="#ad4143">Findings + sources</text>
+<polyline points="1170,950 1296,950" fill="none" stroke="#40586b" stroke-width="2.3" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#go)"/>
+<polyline points="1296,990 1170,990" fill="none" stroke="#ad4143" stroke-width="2.3" stroke-linejoin="round" stroke-dasharray="8 6" marker-end="url(#back)"/>
+<text x="1233.0" y="940.6" font-size="16" font-weight="400" text-anchor="middle" fill="#40586b">Tool requests</text>
+<text x="1233.0" y="1012.6" font-size="16" font-weight="400" text-anchor="middle" fill="#ad4143">Evidence</text>
+<text x="58" y="1061.3" font-size="18" font-weight="600" text-anchor="start" fill="#88510a">Supervisor decision</text>
+<text x="257" y="1060.95" font-size="17" font-weight="400" text-anchor="start" fill="#192f43">Investigate a remaining gap only if a new check is useful and within budget. Otherwise return a cited report and unresolved questions.</text>
+<text x="58" y="1093.95" font-size="17" font-weight="400" text-anchor="start" fill="#40586b">The report goes back through the tool executor to the orchestrator in 01. A simple document lookup skips this research loop.</text>
+<text x="34" y="1158.95" font-size="17" font-weight="600" text-anchor="start" fill="#087162">FIRST TEST</text>
+<text x="183" y="1159.6499999999999" font-size="19" font-weight="400" text-anchor="start" fill="#192f43">“Why does my parser show 20 seconds?”     →     Search the log, revision 2 spec and parser     →     Cite the unit mismatch. 20 ms = 0.020 s.</text></svg>

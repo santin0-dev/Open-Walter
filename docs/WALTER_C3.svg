@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 1240" width="1240" height="1240" role="img" aria-labelledby="name desc"><title id="name">Walter desktop application and dependencies</title><desc id="desc">A direct answer or a research supervisor can request local document retrieval through the same tool executor. Model inference and code execution are remote. Projects and indexes stay local.</desc><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#526678"/></marker></defs><g font-family="Segoe UI, Arial, sans-serif">
+<rect x="0" y="0" width="1240" height="1240" rx="0" fill="#f7fafc" stroke="none" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="36" y="45" font-size="32" font-weight="700" text-anchor="start" fill="#172d42">Walter   /   Desktop components</text>
+<text x="38" y="78" font-size="19" font-weight="400" text-anchor="start" fill="#566c7b">C3   •   Proposed dependencies and research workflow</text>
+<rect x="736" y="48" width="13" height="13" rx="3" fill="#176454" stroke="none" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="757" y="61" font-size="17" font-weight="550" text-anchor="start" fill="#172d42">First prototype</text>
+<rect x="922" y="48" width="13" height="13" rx="3" fill="#674597" stroke="none" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="943" y="61" font-size="17" font-weight="550" text-anchor="start" fill="#172d42">Deep research</text>
+<rect x="1100" y="48" width="13" height="13" rx="3" fill="#a05420" stroke="none" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="1121" y="61" font-size="17" font-weight="550" text-anchor="start" fill="#172d42">External</text>
+<rect x="28" y="108" width="1184" height="904" rx="18" fill="#fff" stroke="#90a7b8" stroke-width="1.6" stroke-dasharray="7 5"/>
+<text x="52" y="143" font-size="16" font-weight="650" text-anchor="start" fill="#566c7b">PYTHON DESKTOP APPLICATION</text>
+<text x="1185" y="143" font-size="16" font-weight="450" text-anchor="end" fill="#566c7b">Arrows show calls or delegation</text>
+<rect x="54" y="165" width="300" height="86" rx="11" fill="#e5f5ee" stroke="#40937a" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="204" y="203" font-size="20" font-weight="650" text-anchor="middle" fill="#176454">Desktop UI</text>
+<text x="204" y="229" font-size="16" font-weight="400" text-anchor="middle" fill="#172d42">Ask, review and approve</text>
+<rect x="435" y="165" width="370" height="86" rx="11" fill="#e5f5ee" stroke="#40937a" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="620" y="203" font-size="20" font-weight="650" text-anchor="middle" fill="#176454">Agent orchestrator</text>
+<text x="620" y="229" font-size="16" font-weight="400" text-anchor="middle" fill="#172d42">Route requests · overall task state</text>
+<rect x="886" y="165" width="300" height="86" rx="11" fill="#e5f5ee" stroke="#40937a" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="1036" y="203" font-size="20" font-weight="650" text-anchor="middle" fill="#176454">Answer validation</text>
+<text x="1036" y="229" font-size="16" font-weight="400" text-anchor="middle" fill="#172d42">Check evidence and citations</text>
+<path d="M354 208H433" fill="none" stroke="#526678" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#a)"/>
+<path d="M805 208H884" fill="none" stroke="#526678" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#a)"/>
+<rect x="54" y="312" width="300" height="86" rx="11" fill="#e5f5ee" stroke="#40937a" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="204" y="350" font-size="20" font-weight="650" text-anchor="middle" fill="#176454">Document ingestion</text>
+<text x="204" y="376" font-size="16" font-weight="400" text-anchor="middle" fill="#172d42">Extract, split and index text</text>
+<rect x="886" y="312" width="300" height="86" rx="11" fill="#ffffff" stroke="#a5b7c6" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="1036" y="350" font-size="20" font-weight="650" text-anchor="middle" fill="#172d42">Project memory</text>
+<text x="1036" y="376" font-size="16" font-weight="400" text-anchor="middle" fill="#172d42">Recall approved decisions</text>
+<path d="M204 251V310" fill="none" stroke="#526678" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#a)"/>
+<path d="M805 231H844V355H884" fill="none" stroke="#526678" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#a)"/>
+<rect x="435" y="312" width="370" height="280" rx="12" fill="#faf8ff" stroke="#9b82c0" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="620" y="343" font-size="22" font-weight="700" text-anchor="middle" fill="#674597">Deep research</text>
+<text x="620" y="371" font-size="17" font-weight="400" text-anchor="middle" fill="#172d42">Clarify if needed → write brief</text>
+<rect x="456" y="387" width="328" height="72" rx="11" fill="#f2edfc" stroke="#9b82c0" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="620" y="418" font-size="20" font-weight="650" text-anchor="middle" fill="#674597">Supervisor</text>
+<text x="620" y="444" font-size="16" font-weight="400" text-anchor="middle" fill="#172d42">Delegate and review coverage</text>
+<rect x="456" y="489" width="328" height="72" rx="11" fill="#f2edfc" stroke="#9b82c0" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="620" y="520" font-size="20" font-weight="650" text-anchor="middle" fill="#674597">1–3 researchers</text>
+<text x="620" y="546" font-size="16" font-weight="400" text-anchor="middle" fill="#172d42">Search, cross-check, report gaps</text>
+<path d="M571 459V487" fill="none" stroke="#526678" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#a)"/>
+<path d="M664 489V461" fill="none" stroke="#526678" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#a)"/>
+<text x="620" y="582" font-size="16" font-weight="600" text-anchor="middle" fill="#674597">Stop → synthesise with sources</text>
+<path d="M620 251V310" fill="none" stroke="#526678" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#a)"/>
+<text x="631" y="287" font-size="15" font-weight="600" text-anchor="start" fill="#674597">Research</text>
+<path d="M435 233H393V683H433" fill="none" stroke="#526678" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#a)"/>
+<text x="382" y="489" font-size="15" font-weight="600" text-anchor="end" fill="#176454">Direct tool call</text>
+<path d="M620 592V637" fill="none" stroke="#526678" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#a)"/>
+<rect x="435" y="639" width="370" height="86" rx="11" fill="#e5f5ee" stroke="#40937a" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="620" y="677" font-size="20" font-weight="650" text-anchor="middle" fill="#176454">Tool executor</text>
+<text x="620" y="703" font-size="16" font-weight="400" text-anchor="middle" fill="#172d42">Validate inputs · enforce permissions</text>
+<rect x="886" y="639" width="300" height="86" rx="11" fill="#e5f5ee" stroke="#40937a" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="1036" y="677" font-size="20" font-weight="650" text-anchor="middle" fill="#176454">Tool registry</text>
+<text x="1036" y="703" font-size="16" font-weight="400" text-anchor="middle" fill="#172d42">Names, schemas and handlers</text>
+<path d="M805 682H884" fill="none" stroke="#526678" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#a)"/>
+<rect x="54" y="639" width="300" height="86" rx="11" fill="#e5f5ee" stroke="#40937a" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="204" y="677" font-size="20" font-weight="650" text-anchor="middle" fill="#176454">Local RAG</text>
+<text x="204" y="703" font-size="16" font-weight="400" text-anchor="middle" fill="#172d42">search_knowledge · SQLite FTS5</text>
+<path d="M435 683H356" fill="none" stroke="#526678" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#a)"/>
+<text x="883" y="463" font-size="18" font-weight="650" text-anchor="start" fill="#674597">Research state</text>
+<text x="883" y="494" font-size="17" font-weight="400" text-anchor="start" fill="#566c7b">One brief for the run</text>
+<text x="883" y="522" font-size="17" font-weight="400" text-anchor="start" fill="#566c7b">One supervisor plan</text>
+<text x="883" y="550" font-size="17" font-weight="400" text-anchor="start" fill="#566c7b">Separate notes per researcher</text>
+<text x="54" y="432" font-size="16" font-weight="400" text-anchor="start" fill="#566c7b">Reads approved files</text>
+<text x="54" y="457" font-size="16" font-weight="400" text-anchor="start" fill="#566c7b">Writes passages to SQLite</text>
+<text x="54" y="572" font-size="16" font-weight="400" text-anchor="start" fill="#566c7b">Returns excerpts with file,</text>
+<text x="54" y="595" font-size="16" font-weight="400" text-anchor="start" fill="#566c7b">revision and page or line</text>
+<rect x="54" y="778" width="300" height="86" rx="11" fill="#ffffff" stroke="#a5b7c6" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="204" y="816" font-size="20" font-weight="650" text-anchor="middle" fill="#172d42">Web search client</text>
+<text x="204" y="842" font-size="16" font-weight="400" text-anchor="middle" fill="#172d42">Read and compare sources</text>
+<rect x="435" y="778" width="370" height="86" rx="11" fill="#ffffff" stroke="#a5b7c6" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="620" y="816" font-size="20" font-weight="650" text-anchor="middle" fill="#172d42">Sandbox client</text>
+<text x="620" y="842" font-size="16" font-weight="400" text-anchor="middle" fill="#172d42">Send approved code and samples</text>
+<rect x="886" y="778" width="300" height="86" rx="11" fill="#ffffff" stroke="#a5b7c6" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="1036" y="816" font-size="20" font-weight="650" text-anchor="middle" fill="#172d42">MCP client</text>
+<text x="1036" y="842" font-size="16" font-weight="400" text-anchor="middle" fill="#172d42">Optional integrations</text>
+<path d="M494 725V751H204V776" fill="none" stroke="#526678" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#a)"/>
+<path d="M620 725V776" fill="none" stroke="#526678" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#a)"/>
+<path d="M746 725V751H1036V776" fill="none" stroke="#526678" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="6 5" marker-end="url(#a)"/>
+<rect x="54" y="892" width="1132" height="95" rx="12" fill="#f2f6fa" stroke="#c6d3dd" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="74" y="924" font-size="17" font-weight="650" text-anchor="start" fill="#172d42">Shared across workflows</text>
+<text x="74" y="956" font-size="18" font-weight="400" text-anchor="start" fill="#172d42">Access checks  ·  transfer approvals  ·  cancellation  ·  task limits</text>
+<rect x="886" y="903" width="286" height="72" rx="11" fill="#e5f5ee" stroke="#40937a" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="1029" y="934" font-size="20" font-weight="650" text-anchor="middle" fill="#176454">Inference provider</text>
+<text x="1029" y="960" font-size="16" font-weight="400" text-anchor="middle" fill="#172d42">Remote model access</text>
+<text x="36" y="1054" font-size="16" font-weight="650" text-anchor="start" fill="#566c7b">OUTSIDE THE DESKTOP APPLICATION</text>
+<rect x="36" y="1078" width="286" height="95" rx="11" fill="#ffffff" stroke="#a5b7c6" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="179" y="1120.5" font-size="20" font-weight="650" text-anchor="middle" fill="#172d42">Local data</text>
+<text x="179" y="1146.5" font-size="16" font-weight="400" text-anchor="middle" fill="#172d42">Files · SQLite · saved notes</text>
+<rect x="338" y="1078" width="270" height="95" rx="11" fill="#fff4e3" stroke="#d99b5f" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="473" y="1120.5" font-size="20" font-weight="650" text-anchor="middle" fill="#a05420">Research services</text>
+<text x="473" y="1146.5" font-size="16" font-weight="400" text-anchor="middle" fill="#172d42">Web · optional MCP servers</text>
+<rect x="624" y="1078" width="278" height="95" rx="11" fill="#fff4e3" stroke="#d99b5f" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="763" y="1120.5" font-size="20" font-weight="650" text-anchor="middle" fill="#a05420">Cloud sandbox</text>
+<text x="763" y="1146.5" font-size="16" font-weight="400" text-anchor="middle" fill="#172d42">Isolated code and maths</text>
+<rect x="918" y="1078" width="286" height="95" rx="11" fill="#fff4e3" stroke="#d99b5f" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="1061" y="1120.5" font-size="20" font-weight="650" text-anchor="middle" fill="#a05420">Cloud model API</text>
+<text x="1061" y="1146.5" font-size="16" font-weight="400" text-anchor="middle" fill="#172d42">Text inputs first</text>
+<path d="M1040 975V1076" fill="none" stroke="#526678" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#a)"/>
+<text x="36" y="1211" font-size="18" font-weight="400" text-anchor="start" fill="#566c7b">Local RAG and memory use local data. Search and sandbox clients call their respective external services.</text>
+</g></svg>

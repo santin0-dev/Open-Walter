@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1040" width="1600" height="1040" font-family="Arial, sans-serif"><title>Walter agentic RAG — indexing and answering a question</title><defs><marker id="go" markerWidth="6" markerHeight="6" refX="5.5" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#40586b"/></marker><marker id="back" markerWidth="6" markerHeight="6" refX="5.5" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#ad4143"/></marker></defs><rect width="100%" height="100%" fill="white"/><text x="32" y="57.25" font-size="35" font-weight="600" text-anchor="start" fill="#192f43">Walter   /   Agentic RAG</text>
+<text x="1036" y="49.949999999999996" font-size="17" font-weight="600" text-anchor="start" fill="#087162">MVP</text>
+<text x="1114" y="50.3" font-size="18" font-weight="400" text-anchor="start" fill="#40586b">One agent   /   One search tool   /   One local index</text>
+<rect x="24" y="88" width="1552" height="203" rx="13" fill="#f7f9fc" stroke="#ccd9e4" stroke-width="1"/>
+<text x="57" y="132.75" font-size="25" font-weight="600" text-anchor="start" fill="#192f43">01    Index the files</text>
+<text x="1201.6875" y="130.3" font-size="18" font-weight="400" text-anchor="start" fill="#40586b">Run locally when you add or change a file.</text>
+<rect x="62" y="160" width="265" height="94" rx="13" fill="#ffffff" stroke="#668198" stroke-width="2"/>
+<text x="194.5" y="200.35" font-size="21" font-weight="600" text-anchor="middle" fill="#192f43">Select files</text>
+<text x="194.5" y="227.95000000000002" font-size="17" font-weight="400" text-anchor="middle" fill="#40586b">Approved project only</text>
+<rect x="410" y="160" width="300" height="94" rx="13" fill="#ffffff" stroke="#668198" stroke-width="2"/>
+<text x="560.0" y="200.35" font-size="21" font-weight="600" text-anchor="middle" fill="#192f43">Extract text</text>
+<text x="560.0" y="227.95000000000002" font-size="17" font-weight="400" text-anchor="middle" fill="#40586b">Read documents, code and logs</text>
+<rect x="800" y="160" width="303" height="94" rx="13" fill="#ffffff" stroke="#668198" stroke-width="2"/>
+<text x="951.5" y="200.35" font-size="21" font-weight="600" text-anchor="middle" fill="#192f43">Split into passages</text>
+<text x="951.5" y="227.95000000000002" font-size="17" font-weight="400" text-anchor="middle" fill="#40586b">Keep file, revision and location</text>
+<rect x="1195" y="160" width="340" height="94" rx="13" fill="#d6f6ea" stroke="#087162" stroke-width="2"/>
+<text x="1365.0" y="200.35" font-size="21" font-weight="600" text-anchor="middle" fill="#192f43">SQLite + FTS5</text>
+<text x="1365.0" y="227.95000000000002" font-size="17" font-weight="400" text-anchor="middle" fill="#40586b">Store passages and index the text</text>
+<polyline points="333,207 404,207" fill="none" stroke="#40586b" stroke-width="2.3" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#go)"/>
+<polyline points="716,207 794,207" fill="none" stroke="#40586b" stroke-width="2.3" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#go)"/>
+<polyline points="1109,207 1189,207" fill="none" stroke="#40586b" stroke-width="2.3" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#go)"/>
+<rect x="24" y="314" width="1552" height="587" rx="13" fill="#f7f9fc" stroke="#ccd9e4" stroke-width="1"/>
+<text x="57" y="358.75" font-size="25" font-weight="600" text-anchor="start" fill="#192f43">02    Answer a project question</text>
+<text x="1540.0" y="356.3" font-size="18" font-weight="400" text-anchor="start" fill="#40586b"></text>
+<text x="604" y="356.3" font-size="18" font-weight="400" text-anchor="start" fill="#40586b">Walter reuses its orchestrator and cloud model.</text>
+<rect x="62" y="417" width="265" height="100" rx="13" fill="#ffffff" stroke="#668198" stroke-width="2"/>
+<text x="194.5" y="460.34999999999997" font-size="21" font-weight="600" text-anchor="middle" fill="#192f43">Chat or researcher</text>
+<text x="194.5" y="487.95" font-size="17" font-weight="400" text-anchor="middle" fill="#40586b">Ask about a project file</text>
+<rect x="410" y="417" width="300" height="100" rx="13" fill="#ffe1dd" stroke="#ad4143" stroke-width="2"/>
+<text x="560.0" y="449.34999999999997" font-size="21" font-weight="600" text-anchor="middle" fill="#192f43">Agent orchestrator</text>
+<text x="560.0" y="477.75" font-size="17" font-weight="400" text-anchor="middle" fill="#40586b">Use the model to choose</text>
+<text x="560.0" y="498.15000000000003" font-size="17" font-weight="400" text-anchor="middle" fill="#40586b">the search terms</text>
+<rect x="800" y="417" width="303" height="100" rx="13" fill="#ffffff" stroke="#668198" stroke-width="2"/>
+<text x="951.5" y="449.34999999999997" font-size="21" font-weight="600" text-anchor="middle" fill="#192f43">Tool executor</text>
+<text x="951.5" y="477.75" font-size="17" font-weight="400" text-anchor="middle" fill="#40586b">Validate the request and</text>
+<text x="951.5" y="498.15000000000003" font-size="17" font-weight="400" text-anchor="middle" fill="#40586b">enforce project permissions</text>
+<rect x="1195" y="417" width="340" height="100" rx="13" fill="#d6f6ea" stroke="#087162" stroke-width="2"/>
+<text x="1365.0" y="449.34999999999997" font-size="21" font-weight="600" text-anchor="middle" fill="#192f43">search_knowledge</text>
+<text x="1365.0" y="477.75" font-size="17" font-weight="400" text-anchor="middle" fill="#40586b">Rank matching passages</text>
+<text x="1365.0" y="498.15000000000003" font-size="17" font-weight="400" text-anchor="middle" fill="#40586b">and keep their source IDs</text>
+<polyline points="333,467 404,467" fill="none" stroke="#40586b" stroke-width="2.3" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#go)"/>
+<polyline points="716,467 794,467" fill="none" stroke="#40586b" stroke-width="2.3" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#go)"/>
+<text x="754" y="454.59999999999997" font-size="16" font-weight="400" text-anchor="middle" fill="#40586b">Query</text>
+<polyline points="1109,447 1189,447" fill="none" stroke="#40586b" stroke-width="2.3" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#go)"/>
+<polyline points="1189,487 1109,487" fill="none" stroke="#ad4143" stroke-width="2.3" stroke-linejoin="round" stroke-dasharray="8 6" marker-end="url(#back)"/>
+<text x="1149.0" y="437.59999999999997" font-size="16" font-weight="400" text-anchor="middle" fill="#40586b">Call</text>
+<text x="1149.0" y="509.59999999999997" font-size="16" font-weight="400" text-anchor="middle" fill="#ad4143">Hits</text>
+<polyline points="1305,411 1305,260" fill="none" stroke="#40586b" stroke-width="2.3" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#go)"/>
+<polyline points="1420,260 1420,411" fill="none" stroke="#ad4143" stroke-width="2.3" stroke-linejoin="round" stroke-dasharray="8 6" marker-end="url(#back)"/>
+<text x="1254" y="343.59999999999997" font-size="16" font-weight="400" text-anchor="middle" fill="#40586b">Search</text>
+<text x="1480" y="343.59999999999997" font-size="16" font-weight="400" text-anchor="middle" fill="#ad4143">Matches</text>
+<rect x="800" y="617" width="303" height="108" rx="13" fill="#fff1c6" stroke="#88510a" stroke-width="2"/>
+<text x="951.5" y="653.35" font-size="21" font-weight="600" text-anchor="middle" fill="#192f43">Enough evidence?</text>
+<text x="951.5" y="681.75" font-size="17" font-weight="400" text-anchor="middle" fill="#40586b">The agent checks the passages</text>
+<text x="951.5" y="702.15" font-size="17" font-weight="400" text-anchor="middle" fill="#40586b">against the original question.</text>
+<polyline points="952,523 952,611" fill="none" stroke="#ad4143" stroke-width="2.3" stroke-linejoin="round" stroke-dasharray="8 6" marker-end="url(#back)"/>
+<text x="973" y="571.6" font-size="16" font-weight="400" text-anchor="start" fill="#ad4143">Approved excerpts or no hits</text>
+<rect x="1195" y="617" width="340" height="108" rx="13" fill="#d6f6ea" stroke="#087162" stroke-width="2"/>
+<text x="1365.0" y="653.35" font-size="21" font-weight="600" text-anchor="middle" fill="#192f43">Answer with citations</text>
+<text x="1365.0" y="681.75" font-size="17" font-weight="400" text-anchor="middle" fill="#40586b">Check each claim against its source.</text>
+<text x="1365.0" y="702.15" font-size="17" font-weight="400" text-anchor="middle" fill="#40586b">Return to the original caller.</text>
+<polyline points="1109,671 1189,671" fill="none" stroke="#40586b" stroke-width="2.3" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#go)"/>
+<text x="1149" y="658.9499999999999" font-size="17" font-weight="600" text-anchor="middle" fill="#087162">Yes</text>
+<rect x="410" y="617" width="300" height="108" rx="13" fill="#e1edff" stroke="#22599c" stroke-width="2"/>
+<text x="560.0" y="653.35" font-size="21" font-weight="600" text-anchor="middle" fill="#192f43">Refine the query</text>
+<text x="560.0" y="681.75" font-size="17" font-weight="400" text-anchor="middle" fill="#40586b">Use a different term or</text>
+<text x="560.0" y="702.15" font-size="17" font-weight="400" text-anchor="middle" fill="#40586b">target the missing detail.</text>
+<polyline points="794,671 716,671" fill="none" stroke="#40586b" stroke-width="2.3" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#go)"/>
+<text x="755" y="655.6" font-size="16" font-weight="400" text-anchor="middle" fill="#22599c">Retry¹</text>
+<polyline points="560,611 560,523" fill="none" stroke="#40586b" stroke-width="2.3" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#go)"/>
+<text x="579" y="570.6" font-size="16" font-weight="400" text-anchor="start" fill="#22599c">New terms</text>
+<rect x="800" y="792" width="303" height="87" rx="13" fill="#edf1f6" stroke="#526c80" stroke-width="2"/>
+<text x="951.5" y="828.85" font-size="21" font-weight="600" text-anchor="middle" fill="#192f43">Explain the gap</text>
+<text x="951.5" y="856.4499999999999" font-size="17" font-weight="400" text-anchor="middle" fill="#40586b">Ask for the missing detail.</text>
+<polyline points="952,731 952,786" fill="none" stroke="#40586b" stroke-width="2.3" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#go)"/>
+<text x="967" y="763.6" font-size="16" font-weight="400" text-anchor="start" fill="#40586b">No useful retry</text>
+<text x="65" y="640.9499999999999" font-size="17" font-weight="600" text-anchor="start" fill="#22599c">KEEP FOR THIS REQUEST</text>
+<text x="65" y="668.9" font-size="18" font-weight="400" text-anchor="start" fill="#40586b">Original question and project</text>
+<text x="65" y="690.5" font-size="18" font-weight="400" text-anchor="start" fill="#40586b">Queries already tried</text>
+<text x="65" y="712.0999999999999" font-size="18" font-weight="400" text-anchor="start" fill="#40586b">Passages and source IDs</text>
+<text x="65" y="733.6999999999999" font-size="18" font-weight="400" text-anchor="start" fill="#40586b">Search count</text>
+<text x="64" y="810.65" font-size="19" font-weight="600" text-anchor="start" fill="#22599c">¹  Proposed limit</text>
+<text x="64" y="841.5" font-size="18" font-weight="400" text-anchor="start" fill="#40586b">Try one new search only if it could fill a gap. Keep useful results</text>
+<text x="64" y="863.1" font-size="18" font-weight="400" text-anchor="start" fill="#40586b">from the first search. Stop if the next query repeats it.</text>
+<text x="1197" y="806.9499999999999" font-size="17" font-weight="600" text-anchor="start" fill="#ad4143">DENIED OR FAILED</text>
+<text x="1197" y="832.55" font-size="17" font-weight="400" text-anchor="start" fill="#40586b">Stop and report the reason.</text>
+<text x="1197" y="852.9499999999999" font-size="17" font-weight="400" text-anchor="start" fill="#40586b">A failed search does not mean</text>
+<text x="1197" y="873.35" font-size="17" font-weight="400" text-anchor="start" fill="#40586b">there are no matching files.</text>
+<text x="36" y="950.6" font-size="16" font-weight="600" text-anchor="start" fill="#087162">EXAMPLE</text>
+<text x="178" y="952.0" font-size="20" font-weight="600" text-anchor="start" fill="#192f43">“What units does this log use?”</text>
+<text x="178" y="994.65" font-size="19" font-weight="400" text-anchor="start" fill="#40586b">Search 1 finds revision 2 in the log. Search 2 finds the revision 2 specification. Walter answers “milliseconds” and cites both files.</text></svg>
